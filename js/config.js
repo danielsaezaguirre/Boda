@@ -5,8 +5,8 @@ window.WEDDING_CONFIG = {
     second: "Angel"
   },
   date: "2027-09-18T19:00:00",
-  venue: "Carrer de la Serra Martés, 32, bajo izquierdo",
-  address: "Benicalap, 46015 València, Valencia",
+  venue: "Masía Santarrita",
+  address: "CV-401, Km 6, 46910 Alfafar, Valencia",
   rsvpDeadline: "2027-05-19",
   whatsappNumber: "34652014707",
   musicFile: "audio/cafe.mp3",
